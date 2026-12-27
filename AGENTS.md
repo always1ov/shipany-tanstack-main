@@ -71,6 +71,23 @@ keep it in sync when adding a new env var to `src/config/index.ts`.
 
 **Rule:** Agent should use `db:push` during development. For production deployments, always use `db:generate` + `db:migrate` and ask the user to review the migration before applying.
 
+## New Site / Major Redesign
+
+Every new site and every major redesign follows the four-step launch standard
+in [docs/SITE-LAUNCH-SOP.md](docs/SITE-LAUNCH-SOP.md):
+
+1. **Reference first** — tear down 2–3 leading overseas sites in the same
+   category and fill in the one-page reference card before writing any code.
+2. **Mockup first** — build only the hero, core tool, and result page as a
+   high-fidelity mockup; the owner confirms the desktop (1440×900) and mobile
+   (390×844) screenshots before the full site is built.
+3. **Pre-launch hard gate** — score every item 0/1 with screenshot evidence
+   (independent QA); any 0 means not ready, do not deploy. Run the
+   `launch-audit` skill alongside it.
+4. **Template upkeep** — fold every lesson back into the template and the SOP.
+
+Hard rule: no reference card + no confirmed hero mockup = no build, no deploy.
+
 ## Architecture
 
 ```
