@@ -125,7 +125,9 @@ Provider credentials live in admin Settings (encrypted at rest when
 | `/sync-upstream`     | Pull in the latest template changes                            |
 
 Agent guidance lives in [AGENTS.md](./AGENTS.md); upgrade steps for existing
-projects in [UPGRADING.md](./UPGRADING.md).
+projects in [UPGRADING.md](./UPGRADING.md). New sites and major redesigns
+follow the four-step launch standard in
+[docs/SITE-LAUNCH-SOP.md](./docs/SITE-LAUNCH-SOP.md).
 
 ## Environment Variables
 
